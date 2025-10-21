@@ -27,7 +27,7 @@
     </dependencies>
 
     <properties>
-        <netty.version>4.1.48.Final</netty.version>
+        <netty.version>4.2.7.Final</netty.version>
         <conscrypt-openjdk-uber.version>2.4.0</conscrypt-openjdk-uber.version>
     </properties>
 

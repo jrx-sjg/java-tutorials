@@ -54,7 +54,7 @@
     </build>
 
     <properties>
-        <quartz.version>2.3.2</quartz.version>
+        <quartz.version>2.5.0</quartz.version>
         <c3p0.version>0.9.5.5</c3p0.version>
     </properties>
 
